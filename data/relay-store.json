@@ -1,0 +1,37 @@
+{
+  "rooms": [
+    {
+      "roomCode": "2SSXCZ",
+      "workspaceName": "Personal Workspace",
+      "createdAt": 1798207664801,
+      "devices": {
+        "laptop-c723e870-5951-4a28-b709-28205e015dbf": {
+          "deviceId": "laptop-c723e870-5951-4a28-b709-28205e015dbf",
+          "name": "Windows Laptop",
+          "role": "laptop",
+          "online": true,
+          "lastSeen": 1798209366096,
+          "connectedAt": 1798209366096,
+          "meta": {
+            "os": "Windows",
+            "browser": "Chrome",
+            "batteryLevel": 38,
+            "batteryCharging": false,
+            "networkType": "3G",
+            "screenWidth": 1366,
+            "screenHeight": 768,
+            "orientation": "landscape",
+            "wakeLockActive": false,
+            "torchActive": false,
+            "alarmActive": false,
+            "streamActive": "none",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          }
+        }
+      },
+      "clipboard": [],
+      "files": [],
+      "activity": []
+    }
+  ]
+}

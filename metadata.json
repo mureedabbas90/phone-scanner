@@ -1,0 +1,6 @@
+{
+  "name": "RelayDeck",
+  "description": "Control and connect your mobile phones from your laptop anytime, anywhere with live camera streaming, remote actions, clipboard sync, and instant file transfer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
